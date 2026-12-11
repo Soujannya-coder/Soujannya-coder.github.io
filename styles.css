@@ -390,24 +390,26 @@ html[data-theme="light"] .icon-sun {
 
 .profile-hero-header {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 16px;
-  padding: 20px 20px 16px;
+  text-align: center;
+  gap: 14px;
+  padding: 28px 20px 20px;
   border-bottom: 1px solid var(--border);
 }
 
 .avatar-ring {
   flex-shrink: 0;
-  padding: 2.5px;
+  padding: 3.5px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  box-shadow: 0 8px 24px -8px rgba(56, 189, 248, 0.45);
+  box-shadow: 0 12px 32px -10px rgba(56, 189, 248, 0.5);
 }
 
 .profile-avatar {
   display: block;
-  width: 80px;
-  height: 80px;
+  width: 156px;
+  height: 156px;
   border-radius: 50%;
   object-fit: cover;
   background: var(--bg-elevated);
