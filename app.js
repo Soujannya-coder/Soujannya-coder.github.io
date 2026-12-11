@@ -1,4 +1,5 @@
 import { featuredProjects, githubProjects, skillCategories } from './data.js';
+import { getFlagshipDiagram, getProjectGraphic } from './graphics.js';
 
 const CATEGORY_ALL = 'All';
 
@@ -36,6 +37,13 @@ function renderFeaturedProjects() {
       tags.appendChild(createEl('span', 'tag', tech));
     });
     topBlock.appendChild(tags);
+
+    const diagramMarkup = getFlagshipDiagram(project.id);
+    if (diagramMarkup) {
+      const diagramWrap = createEl('div', 'diagram-wrap');
+      diagramWrap.innerHTML = diagramMarkup;
+      topBlock.appendChild(diagramWrap);
+    }
 
     const list = createEl('ul', 'bullet-list');
     project.highlights.forEach((point) => {
@@ -92,6 +100,12 @@ function renderGithubProjects(activeCategory) {
     link.setAttribute('aria-label', `Open ${project.title} repository on GitHub`);
     top.append(lang, link);
 
+    const graphicMarkup = getProjectGraphic(project.id);
+    const graphicWrap = createEl('div', 'mini-graphic-wrap');
+    if (graphicMarkup) {
+      graphicWrap.innerHTML = graphicMarkup;
+    }
+
     const body = createEl('div');
     body.appendChild(createEl('h4', 'mini-project-title', project.title));
     body.appendChild(createEl('p', 'mini-project-desc', project.description));
@@ -102,7 +116,7 @@ function renderGithubProjects(activeCategory) {
       tags.appendChild(createEl('span', 'tag', tag));
     });
 
-    card.append(top, body, tags);
+    card.append(top, graphicWrap, body, tags);
     grid.appendChild(card);
   });
 }

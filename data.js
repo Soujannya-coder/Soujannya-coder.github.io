@@ -1,5 +1,6 @@
 export const featuredProjects = [
   {
+    id: 'multi-agent',
     badge: 'Flagship · Multi-Agent Architecture',
     title: 'Autonomous Multi-Agent Task Execution Platform',
     repoUrl: 'https://github.com/Soujannya-coder/Soujannya-coder-Autonomous-Multi-Agent-Task-Execution-Platform',
@@ -11,6 +12,7 @@ export const featuredProjects = [
     ]
   },
   {
+    id: 'resolveai',
     badge: 'Flagship · RAG & Customer Support',
     title: 'ResolveAI – AI-Powered Customer Support & Resolution Platform',
     repoUrl: 'https://github.com/Soujannya-coder/resolveai',
@@ -26,6 +28,7 @@ export const featuredProjects = [
 
 export const githubProjects = [
   {
+    id: 'log-intelligent-service',
     title: 'Log Intelligent Service',
     repoName: 'log-intelligent-service',
     repoUrl: 'https://github.com/Soujannya-coder/log-intelligent-service',
@@ -36,6 +39,7 @@ export const githubProjects = [
     tags: ['Python', 'Backend', 'Log Analysis']
   },
   {
+    id: 'chat-with-pdf',
     title: 'Chat with PDF Powered by GPT-3.5',
     repoName: 'Chat-with-PDF-Powered-by-GPT3.5',
     repoUrl: 'https://github.com/Soujannya-coder/Chat-with-PDF-Powered-by-GPT3.5',
@@ -46,6 +50,7 @@ export const githubProjects = [
     tags: ['Python', 'GPT-3.5', 'LLM', 'Document QA']
   },
   {
+    id: 'air-pollution',
     title: 'Air Pollution Monitoring with IoT & ML',
     repoName: 'Air-Pollution-Monitoring-with-IOT-and-ML',
     repoUrl: 'https://github.com/Soujannya-coder/Air-Pollution-Monitoring-with-IOT-and-ML',
@@ -56,6 +61,7 @@ export const githubProjects = [
     tags: ['Python', 'Machine Learning', 'IoT']
   },
   {
+    id: 'sentiment-analysis',
     title: 'Sentiment Analysis on Tweets',
     repoName: 'SENTIMENT-ANALYSIS-ON-TWEETS',
     repoUrl: 'https://github.com/Soujannya-coder/SENTIMENT-ANALYSIS-ON-TWEETS',
@@ -66,6 +72,7 @@ export const githubProjects = [
     tags: ['Python', 'NLP', 'Sentiment Analysis']
   },
   {
+    id: 'face-recognition',
     title: 'Attendance System Using Face Recognition',
     repoName: 'Attendance-System-Using-Face-Recognition',
     repoUrl: 'https://github.com/Soujannya-coder/Attendance-System-Using-Face-Recognition',
@@ -76,6 +83,7 @@ export const githubProjects = [
     tags: ['Computer Vision', 'Face Recognition', 'Web']
   },
   {
+    id: 'credit-card-dashboard',
     title: 'Credit Card Financial Dashboard',
     repoName: 'CREDIT-CARD-FINANCIAL-DASHBOARD-USING-POWER-BI',
     repoUrl: 'https://github.com/Soujannya-coder/CREDIT-CARD-FINANCIAL-DASHBOARD-USING-POWER-BI',
@@ -86,6 +94,7 @@ export const githubProjects = [
     tags: ['Power BI', 'Analytics', 'Visualization']
   },
   {
+    id: 'job-market-eda',
     title: 'Data Science Job Market EDA',
     repoName: 'DATA-SCIENCE-JOB-MARKET-EDA',
     repoUrl: 'https://github.com/Soujannya-coder/DATA-SCIENCE-JOB-MARKET-EDA',

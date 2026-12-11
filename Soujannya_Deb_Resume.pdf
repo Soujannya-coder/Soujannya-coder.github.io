@@ -1,0 +1,131 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 4033 >> stream
+BT
+/F2 18 Tf
+1 0 0 1 48 755 Tm
+(Soujannya Deb) Tj
+/F1 9.5 Tf
+1 0 0 1 48 732.5 Tm
+(Hyderabad, India | +91-8583990777 | Sdeb.soujannya@gmail.com) Tj
+/F1 9.5 Tf
+1 0 0 1 48 718.5 Tm
+(linkedin.com/in/Soujannya-Deb | github.com/Soujannya-coder) Tj
+/F2 11.5 Tf
+1 0 0 1 48 696.5 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9.5 Tf
+1 0 0 1 48 680.5 Tm
+(AI Engineer with nearly 2 years of experience specializing in agentic AI platforms, LLM routing and) Tj
+/F1 9.5 Tf
+1 0 0 1 48 666.5 Tm
+(governance, and scalable Python microservices using FastAPI, LangGraph, and Kafka. Focused on) Tj
+/F1 9.5 Tf
+1 0 0 1 48 652.5 Tm
+(building reliable, observable, and efficient AI systems.) Tj
+/F2 11.5 Tf
+1 0 0 1 48 632.5 Tm
+(WORK EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 48 616.5 Tm
+(Tata Consultancy Services \(TCS\) - Software Engineer \(India\) | Feb 2025 - Present) Tj
+/F1 9 Tf
+1 0 0 1 48 602.0 Tm
+(Tech Stack: Python, FastAPI, LangGraph, Agno, LiteLLM, Kafka, MCP, Langfuse, Docker) Tj
+/F1 9.2 Tf
+1 0 0 1 48 588.5 Tm
+(- Developed modular Python backend services using FastAPI with Pydantic request validation.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 574.8 Tm
+(- Built multi-agent workflows using LangGraph and Agno, integrating LLMs via LiteLLM.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 561.0999999999999 Tm
+(- Integrated Kafka messaging and MCP tools for async processing and external tool execution.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 547.3999999999999 Tm
+(- Implemented LLM observability with Langfuse and applied OAuth2, RBAC, and Docker.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 533.6999999999998 Tm
+(- Received the Best Team Award twice in recognition of team achievements at TCS.) Tj
+/F2 11.5 Tf
+1 0 0 1 48 513.9999999999998 Tm
+(FEATURED PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 48 497.9999999999998 Tm
+(1. Autonomous Multi-Agent Task Execution Platform) Tj
+/F1 9 Tf
+1 0 0 1 48 483.4999999999998 Tm
+(Tech Stack: Python, FastAPI, LangGraph, MongoDB) Tj
+/F1 9.2 Tf
+1 0 0 1 48 469.9999999999998 Tm
+(- Built an AI-driven task execution platform using FastAPI supporting structured tool calling.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 456.2999999999998 Tm
+(- Designed Planner, Executor, and Validator agents in LangGraph with dynamic re-planning.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 442.5999999999998 Tm
+(- Implemented stateful workflow orchestration and MongoDB-based persistent memory.) Tj
+/F2 10 Tf
+1 0 0 1 48 424.8999999999998 Tm
+(2. ResolveAI - AI-Powered Customer Support & Resolution Platform) Tj
+/F1 9 Tf
+1 0 0 1 48 410.3999999999998 Tm
+(Tech Stack: Python, FastAPI, React, TypeScript, PostgreSQL, PGVector, LangGraph, Gemini API) Tj
+/F1 9.2 Tf
+1 0 0 1 48 396.8999999999998 Tm
+(- Building an AI-powered support platform to streamline tickets and automate query resolution.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 383.1999999999998 Tm
+(- Developing modular FastAPI backends and PostgreSQL models for auth and ticket workflows.) Tj
+/F1 9.2 Tf
+1 0 0 1 48 369.49999999999983 Tm
+(- Integrating RAG workflows with LangGraph and PGVector for contextual retrieval.) Tj
+/F2 11.5 Tf
+1 0 0 1 48 349.79999999999984 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.2 Tf
+1 0 0 1 48 333.79999999999984 Tm
+(Languages & Backend: Python, SQL, FastAPI, REST APIs, Pydantic) Tj
+/F1 9.2 Tf
+1 0 0 1 48 320.09999999999985 Tm
+(AI & LLM Engineering: LangGraph, LangChain, Agno, LiteLLM, Multi-Agent Systems, RAG, MCP) Tj
+/F1 9.2 Tf
+1 0 0 1 48 306.39999999999986 Tm
+(Databases & Vector Search: PostgreSQL, MongoDB, PGvector, Vector Search, Embeddings) Tj
+/F1 9.2 Tf
+1 0 0 1 48 292.6999999999999 Tm
+(Messaging & Observability: Apache Kafka, Langfuse, LLM Tracing) Tj
+/F1 9.2 Tf
+1 0 0 1 48 278.9999999999999 Tm
+(Tools & Security: Docker, Git, GitHub, OAuth2, RBAC) Tj
+/F2 11.5 Tf
+1 0 0 1 48 259.2999999999999 Tm
+(EDUCATION & ACHIEVEMENTS) Tj
+/F2 9.8 Tf
+1 0 0 1 48 243.2999999999999 Tm
+(Maulana Abul Kalam Azad University of Technology \(2020 - 2024\)) Tj
+/F1 9.2 Tf
+1 0 0 1 48 228.9999999999999 Tm
+(B.Tech in Computer Science \(Data Science\) | GPA: 8.61 / 10.0) Tj
+/F1 9.2 Tf
+1 0 0 1 48 215.2999999999999 Tm
+(Achievement: Team Lead - Smart India Hackathon 2022 National Finalist \(6-member team\).) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004336 00000 n 
+0000004406 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+4481
+%%EOF
