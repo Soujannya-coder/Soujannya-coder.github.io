@@ -388,6 +388,51 @@ html[data-theme="light"] .icon-sun {
   color: var(--text-dim);
 }
 
+.profile-hero-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.avatar-ring {
+  flex-shrink: 0;
+  padding: 2.5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 8px 24px -8px rgba(56, 189, 248, 0.45);
+}
+
+.profile-avatar {
+  display: block;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--bg-elevated);
+}
+
+.profile-name {
+  margin: 0 0 2px;
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.profile-role {
+  margin: 0 0 2px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.profile-loc {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
 .terminal-body {
   padding: 20px;
   display: flex;
